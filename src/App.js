@@ -1,23 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import { Link } from "react-router-dom";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
+    <div className="flex flex-col items-center justify-center h-screen bg-gray-100">
+      <h1 className="text-3xl font-bold mb-6">Bienvenido 🚀</h1>
+      <div className="space-x-4">
+        <Link
+          to="/login"
+          className="bg-blue-600 text-white px-4 py-2 rounded-lg shadow hover:bg-blue-700"
         >
-          Learn React
-        </a>
-      </header>
+          Iniciar Sesión
+        </Link>
+        <Link
+          to="/register"
+          className="bg-green-600 text-white px-4 py-2 rounded-lg shadow hover:bg-green-700"
+        >
+          Registrarse
+        </Link>
+      </div>
     </div>
   );
 }
